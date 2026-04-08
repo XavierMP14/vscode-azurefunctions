@@ -1432,7 +1432,7 @@
         "@azure/arm-msi": "^2.1.0",
         "@azure/arm-resources": "^5.2.0",
         "@microsoft/eslint-config-azuretools": "^0.2.2",
-        "@microsoft/vscode-azext-dev": "^2.0.2",
+        "@microsoft/vscode-azext-dev": "^2.1.2",
         "@types/fs-extra": "^8.1.0",
         "@types/gulp": "^4.0.10",
         "@types/gulp-filter": "^3.0.33",
@@ -1447,7 +1447,7 @@
         "@typescript-eslint/eslint-plugin": "^5.59.11",
         "@vscode/test-electron": "^2.3.8",
         "@vscode/vsce": "^2.19.0",
-        "copy-webpack-plugin": "^6.0.3",
+        "copy-webpack-plugin": "^14.0.0",
         "eslint": "^8.42.0",
         "eslint-plugin-import": "^2.27.5",
         "gulp": "^5.0.0",
@@ -1465,7 +1465,7 @@
         "vinyl-source-stream": "^2.0.0",
         "vscode-azurekudu": "^0.2.0",
         "vscode-jsonrpc": "^8.2.1",
-        "webpack": "^5.96.1",
+        "webpack": "^5.105.4",
         "webpack-cli": "^4.6.0"
     },
     "dependencies": {
